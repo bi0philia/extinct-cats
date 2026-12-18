@@ -8,4 +8,14 @@
 
 현재 v0: 카스피호랑이 1종. 나머지 11종은 이름만 인식하고 입자 상태로 남습니다.
 
-로컬 실행: `python -m http.server` 후 `http://localhost:8000` (ES module이라 file:// 불가, 마이크는 https 또는 localhost 필요).
+## Running locally
+
+This is a static site. From this directory run:
+
+```bash
+python -m http.server 8000
+```
+
+Open `http://localhost:8000` (microphone access requires HTTPS or localhost).
+
+See `PROJECT_BRIEF.md` for the full concept, interaction principles, known risks and next steps; see `RESUME.md` for the short handoff to a future session.
